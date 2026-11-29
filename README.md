@@ -2,7 +2,7 @@
 
 A hands-on enterprise network architecture designed, configured, and verified in **Cisco Packet Tracer**. This project demonstrates network segmentation using **802.1Q VLANs**, **Router-on-a-Stick** inter-VLAN routing, and **Extended IP Access Control Lists (ACL)** to isolate guest traffic from internal corporate resources.
 
-![Network Topology](image_1.png)
+![Network Topology](image_2.png)
 
 ## 🏗️ Network Architecture & IP Addressing Plan
 
@@ -28,6 +28,6 @@ End-to-end connectivity and security policies were verified using ICMP echo requ
 
 ## 📂 Repository Contents
 - `project.pkt` — Complete Cisco Packet Tracer simulation file.
-- `image_1.png` — Segmented network topology diagram.
-- `image_2.png` — Full Packet Tracer workspace overview.
+- `image_1.png` — Full Packet Tracer workspace overview.
+- `image_2.png` — Segmented network topology diagram.
 - `image_3.png` — PDU verification & ACL blocking test results.
